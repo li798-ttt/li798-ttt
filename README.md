@@ -19,6 +19,7 @@
 - [tcc-transaction-message](https://github.com/li798-ttt/tcc-transaction-message) — 基于 TCC 模型的分布式事务消息服务
 - [deep-research-multi-agent](https://github.com/li798-ttt/deep-research-multi-agent) — LangGraph 编排的 6-Agent 行业调研系统（RAG + SSE + 断点恢复）
 - [settlement-platform](https://github.com/li798-ttt/settlement-platform) — 多渠道统一交易结算平台（规则引擎 / 对账 / 幂等 / 可观测）
+- [rag-doc-qa](https://github.com/li798-ttt/rag-doc-qa) — 文档上传式 RAG 智能问答（多格式解析 / 中文分块 / MMR 检索 / SSE 流式 / 引用溯源）
 
 ## 联系
 
